@@ -1,0 +1,26 @@
+html,
+body {
+    margin: 0;
+    background: black;
+}
+
+#pages {
+    width: 100svw;
+    height: 100svh;
+}
+
+#pages>div:not(.active) {
+    display: none;
+}
+
+#pages>div {
+    width: 100%;
+    height: 100%;
+}
+
+.arrows {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
